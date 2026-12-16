@@ -1,0 +1,12 @@
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
+
+WORKDIR /app
+COPY main.py .
+
+EXPOSE 8000
+USER 1001
+
+CMD ["python", "main.py"]
